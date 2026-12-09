@@ -1,4 +1,4 @@
 # CrazyCatToll3D
 wow
-npx localtunnel --port 3000 --subdomain cattoll3d
+npx localtunnel --port 3000 --subdomain cct3D
 node server.js
